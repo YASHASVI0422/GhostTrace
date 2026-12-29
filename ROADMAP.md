@@ -4,7 +4,7 @@ Incremental build plan — one focused, tested step at a time.
 
 ## Phase 1 — Product Foundation
 - [x] **01** Repository structure, Git setup, `.gitignore`, and baseline docs
-- [ ] **02** Frontend foundation (React, Vite, TypeScript, Tailwind, design tokens)
+- [x] **02** Frontend foundation (React, Vite, TypeScript, Tailwind, design tokens)
 - [ ] **03** Public website (navigation, hero, product positioning, footer)
 - [ ] **04** Product storytelling (features, workflow, methodology, tech stack, demo preview)
 - [ ] **05** Application shell (sidebar, topbar, responsive dashboard layout, empty states)

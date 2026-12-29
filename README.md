@@ -38,6 +38,21 @@ GhostTrace/
 └── docs/              # API, database, and forensic notes
 ```
 
+## Local Development
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev      # http://127.0.0.1:5173
+npm run test     # Vitest
+npm run lint     # ESLint
+npm run build    # Type-check + production bundle
+```
+
+Backend setup (FastAPI + SQLite) starts later in Phase 1.
+
 ## Documentation
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — system design and key trade-offs
